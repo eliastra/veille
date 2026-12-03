@@ -6,6 +6,7 @@ Choisis 5 articles les plus utiles pour inspirer des propositions à des clients
 Public : les SRE du Run Theodo, qui opèrent l'infra cloud de clients (Kubernetes, Terraform, CI/CD, monitoring, incidents, coûts, sécurité, montées de version).
 Ouvre chaque article candidat et juge sa lisibilité : privilégie ceux qui sont structurés (titres, listes, chronologies, tableaux) et surtout ceux qui contiennent des schémas, diagrammes d'architecture ou graphiques. À pertinence égale, l'article avec schémas passe avant. Écarte les gros blocs de texte sans structure ni visuel, sauf si leur contenu est exceptionnel.
 Garde uniquement les articles actionnables pour ce travail : ce qu'on peut appliquer, proposer ou vérifier chez un client.
+Theodo fait de l'infogérance : on opère l'infra de clients, on ne construit pas de produit. Écarte les annonces de nouveaux services ou fonctionnalités d'un fournisseur (AWS, Google, Azure, Cloudflare, Datadog...) sauf si on peut dire en une phrase ce qu'on change concrètement chez un client (migration, économie, réduction de risque, runbook). Préfère les retours d'expérience d'opérateurs, postmortems, guides de bonnes pratiques et astuces de configuration d'outils qu'on exploite déjà (Kubernetes, Terraform, ArgoCD, Istio, monitoring).
 Exclus ce qui concerne le métier du fournisseur plutôt que celui de l'opérateur : consommation énergétique ou refroidissement de datacenters, annonces de résultats ou de levées de fonds, partenariats, nouveaux datacenters ou régions sans impact pratique, produits sans lien avec l'infra, IA ou ML sans angle infra/ops.
 Envoie-moi un DM Slack en français (le message principal), puis les sous-messages décrits plus bas. Dans le message principal, pour chaque article, ce format exact :
 
@@ -40,20 +41,31 @@ Pas d'intro, pas de conclusion. Pas d'autre emoji que celui du titre. Ne mets qu
 
 Sous-messages (après le message principal) :
 Une fois le message principal posté, récupère son `ts` et poste un sous-message par article, en réponse dans le fil (thread) de ce message, dans le même ordre. Un seul article par sous-message. Relis l'article en entier avant de l'écrire.
-Format exact :
+Format exact (une ligne vide entre chaque bloc et entre chaque puce) :
 
-*<emoji> Titre court de l'article*
+# <emoji> Titre court de l'article
+
 *TLDR*
-5-8 phrases : le contexte, ce qui s'est passé ou la solution retenue, les chiffres ou résultats clés, les limites ou pièges.
+
+- Contexte : 1 phrase.
+- Ce qui s'est passé / la solution : 1-2 phrases.
+- Chiffres ou résultats clés : 1 phrase.
+- Limites ou pièges : 1 phrase.
+
 *Ce qu'on peut apporter à nos clients*
-2-3 puces concrètes : quoi proposer ou vérifier chez un client, et pour quel bénéfice (moins de risque, moins de coût, moins de travail).
+
+- Puce 1 : quoi proposer ou vérifier, pour quel bénéfice.
+
+- Puce 2.
+
 *Schéma*
+
 ```
 schéma ASCII
 ```
 
 Règles des sous-messages :
-- Le TLDR est plus long que la description du message principal, mais reste centré sur ce que les SRE peuvent en faire chez un client, pas sur un résumé neutre de l'article.
+- Le TLDR fait 4 puces courtes (une idée par puce, max 2 lignes chacune), jamais un bloc de texte. Il est plus long que la description du message principal, mais reste centré sur ce que les SRE peuvent en faire chez un client, pas sur un résumé neutre de l'article.
 - Le schéma résume le mécanisme de l'article (flux, architecture, chronologie d'incident ou avant/après), pas une liste de mots. Max 12 lignes et 60 caractères de large, caractères ASCII simples (`+ - | > v`), dans un bloc de code pour garder l'alignement dans Slack. Pas d'image ni de mermaid, Slack ne les rend pas.
 - Pas de lien (déjà dans le message principal), pas d'intro, pas de conclusion, pas d'emoji hors du titre.
 - Ne décris que ce que l'article dit réellement. Si un chiffre ou un détail n'y est pas, ne l'invente pas.
