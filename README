@@ -28,6 +28,7 @@ Le titre est un heading H1 (`# `), la source est en italique. Cela suppose un en
 ## Gérer les sources
 
 - Tester un flux avant de l'ajouter : `curl -sL -A "Mozilla/5.0" <url>` (code 200, `<item>` ou `<entry>` présents, date du dernier article récente).
-- Sources françaises prioritaires : Doctolib, Leboncoin, Alan, Clever Cloud, Scaleway, Sfeir.dev, Ippon.
+- Périmètre : blogs de sociétés d'infogérance (Fairwinds, Percona), postmortems, et blogs des produits qu'on opère (Kubernetes, Istio, Argo, HashiCorp, Grafana, Prometheus, AWS ops/coûts).
+- Retirées car hors périmètre (entreprises produit, ESN dev, hébergeurs, blogs fournisseurs génériques) : Doctolib, Leboncoin, Alan, Netflix, GitHub Engineering, Sfeir.dev, Ippon, Clever Cloud, Scaleway, AWS Architecture, Google Cloud, Azure, Datadog.
 - Retirées car hors cible ou inactives : BlaBlaCar, Qonto, Criteo, OVHcloud (contenu surtout IA, partenariats ou datacenters).
 - Écartées car flux morts ou inaccessibles : Back Market, Swile, Dailymotion, Padok, Deezer.
